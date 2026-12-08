@@ -1,0 +1,347 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Gestione del calendario settimanale e delle richieste di utilizzo delle sale di Palazzo Lumo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni distribuite nella settimana e disponibilità delle sale.",
+      "metrics": [
+        {
+          "label": "Prenotazioni della settimana",
+          "value": "12"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "Richieste da confermare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzazione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/04/2025",
+          "09:00–10:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/04/2025",
+          "11:00–12:00",
+          "Sala Lumo",
+          "Gruppo Brina",
+          "Confermata"
+        ],
+        [
+          "15/04/2025",
+          "09:30–10:30",
+          "Sala Corallo",
+          "Ufficio Selva",
+          "Da confermare"
+        ],
+        [
+          "15/04/2025",
+          "14:00–15:00",
+          "Sala Vela",
+          "Circolo Rugiada",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "10:00–11:30",
+          "Sala Lumo",
+          "Ufficio Aster",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "15:00–16:00",
+          "Sala Corallo",
+          "Gruppo Foschia",
+          "Da confermare"
+        ],
+        [
+          "17/04/2025",
+          "09:00–10:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "17/04/2025",
+          "13:30–14:30",
+          "Sala Lumo",
+          "Laboratorio Ondina",
+          "Confermata"
+        ],
+        [
+          "18/04/2025",
+          "10:30–11:30",
+          "Sala Corallo",
+          "Ufficio Selva",
+          "Annullata"
+        ],
+        [
+          "18/04/2025",
+          "14:00–15:00",
+          "Sala Vela",
+          "Gruppo Brina",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzazione",
+        "Stato"
+      ]
+    },
+    {
+      "id": "elenco-richieste",
+      "title": "Elenco richieste",
+      "description": "Richieste recenti con durata, partecipanti e stato di lavorazione.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "4"
+        },
+        {
+          "label": "In attesa di conferma",
+          "value": "2"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzazione",
+        "Partecipanti",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/04/2025",
+          "09:00–10:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "8",
+          "Confermata"
+        ],
+        [
+          "14/04/2025",
+          "11:00–12:00",
+          "Sala Lumo",
+          "Gruppo Brina",
+          "6",
+          "Confermata"
+        ],
+        [
+          "15/04/2025",
+          "09:30–10:30",
+          "Sala Corallo",
+          "Ufficio Selva",
+          "12",
+          "Da confermare"
+        ],
+        [
+          "15/04/2025",
+          "14:00–15:00",
+          "Sala Vela",
+          "Circolo Rugiada",
+          "10",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "10:00–11:30",
+          "Sala Lumo",
+          "Ufficio Aster",
+          "9",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "15:00–16:00",
+          "Sala Corallo",
+          "Gruppo Foschia",
+          "7",
+          "Da confermare"
+        ],
+        [
+          "17/04/2025",
+          "09:00–10:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "8",
+          "Confermata"
+        ],
+        [
+          "17/04/2025",
+          "13:30–14:30",
+          "Sala Lumo",
+          "Laboratorio Ondina",
+          "11",
+          "Confermata"
+        ],
+        [
+          "18/04/2025",
+          "10:30–11:30",
+          "Sala Corallo",
+          "Ufficio Selva",
+          "12",
+          "Annullata"
+        ],
+        [
+          "18/04/2025",
+          "14:00–15:00",
+          "Sala Vela",
+          "Gruppo Brina",
+          "6",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzazione",
+        "Partecipanti",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-e-capacita",
+      "title": "Sale e capacità",
+      "description": "Panoramica delle sale prenotabili e delle principali dotazioni.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "3"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "30"
+        },
+        {
+          "label": "Sale attrezzate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzazione",
+        "Capacità",
+        "Dotazioni"
+      ],
+      "rows": [
+        [
+          "14/04/2025",
+          "09:00–10:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "8",
+          "Schermo"
+        ],
+        [
+          "14/04/2025",
+          "11:00–12:00",
+          "Sala Lumo",
+          "Gruppo Brina",
+          "10",
+          "Lavagna"
+        ],
+        [
+          "15/04/2025",
+          "09:30–10:30",
+          "Sala Corallo",
+          "Ufficio Selva",
+          "12",
+          "Schermo e lavagna"
+        ],
+        [
+          "15/04/2025",
+          "14:00–15:00",
+          "Sala Vela",
+          "Circolo Rugiada",
+          "8",
+          "Schermo"
+        ],
+        [
+          "16/04/2025",
+          "10:00–11:30",
+          "Sala Lumo",
+          "Ufficio Aster",
+          "10",
+          "Lavagna"
+        ],
+        [
+          "16/04/2025",
+          "15:00–16:00",
+          "Sala Corallo",
+          "Gruppo Foschia",
+          "12",
+          "Schermo e lavagna"
+        ],
+        [
+          "17/04/2025",
+          "09:00–10:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "8",
+          "Schermo"
+        ],
+        [
+          "17/04/2025",
+          "13:30–14:30",
+          "Sala Lumo",
+          "Laboratorio Ondina",
+          "10",
+          "Lavagna"
+        ],
+        [
+          "18/04/2025",
+          "10:30–11:30",
+          "Sala Corallo",
+          "Ufficio Selva",
+          "12",
+          "Schermo e lavagna"
+        ],
+        [
+          "18/04/2025",
+          "14:00–15:00",
+          "Sala Vela",
+          "Gruppo Brina",
+          "8",
+          "Schermo"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzazione",
+        "Capacità",
+        "Dotazioni"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
